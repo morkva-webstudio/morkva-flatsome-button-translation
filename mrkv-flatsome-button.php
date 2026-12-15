@@ -6,6 +6,7 @@
  * Version: 0.1.2
  * Tested up to: 7.1
  * WC tested up to: 11.3
+ * Requires PHP: 7.4
  * Author: MORKVA
  * Text Domain: morkva-flatsome-button-translation
  * License: GPLv2
